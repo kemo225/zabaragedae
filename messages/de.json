@@ -1,0 +1,672 @@
+{
+  "NotFound": {
+    "title": "404",
+    "subtitle": "Seite nicht gefunden",
+    "description": "Hoppla! Die von Ihnen gesuchte Seite existiert nicht, wurde entfernt oder ist vorübergehend nicht verfügbar.",
+    "backToHome": "Zurück zur Startseite"
+  },
+  "Header": {
+    "logoHome": "Hurghada Zabargad Tours Startseite",
+    "openCart": "Warenkorb öffnen",
+    "openMenu": "Menü öffnen",
+    "closeMenu": "Menü schließen"
+  },
+  "LocaleSwitcher": {
+    "label": "Sprache ändern",
+    "english": "Englisch",
+    "french": "Französisch",
+    "german": "Deutsch",
+    "polish": "Polnisch"
+  },
+  "Navigation": {
+    "home": "Startseite",
+    "destinations": "Reiseziele",
+    "trips": "Reisen",
+    "gallery": "Galerie",
+    "blogs": "Blog",
+    "about": "Über uns",
+    "contact": "Kontakt",
+    "faq": "FAQ",
+    "allDestinations": "Alle Reiseziele",
+    "breadcrumbLabel": "Brotkrümelnavigation"
+  },
+  "Hero": {
+    "ariaLabel": "Ausgewählte Reiseerlebnisse in Ägypten",
+    "cta": "Reisen entdecken",
+    "controls": {
+      "previousSlide": "Vorherige Folie",
+      "nextSlide": "Nächste Folie"
+    },
+    "destinationCards": {
+      "view": "{destination} ansehen"
+    },
+    "destinations": {
+      "redSea": "Rotes Meer",
+      "luxor": "Luxor",
+      "giza": "Gizeh"
+    },
+    "slides": {
+      "boat": {
+        "subtitle": "Entdecken",
+        "title": "Jede Reise hat eine Geschichte. Beginne deine in Ägypten.",
+        "description": "Von den goldenen Dünen der Sahara bis zu den farbenprächtigen Korallenriffen des Roten Meeres erwarten dich unvergessliche Abenteuer für jeden Reisestil."
+      },
+      "sunset": {
+        "subtitle": "Entdecken",
+        "title": "Wo jeder Sonnenuntergang eine alte Geschichte erzählt",
+        "description": "Erlebe, wie goldene Sonnenuntergänge Sahara und Nil in Bernstein- und Rosétönen leuchten lassen, und nimm Ägyptens zeitlose Schönheit mit nach Hause."
+      },
+      "prim": {
+        "subtitle": "Entdecken",
+        "title": "Wandere durch Jahrtausende Geschichte",
+        "description": "Stehe vor den majestätischen Pyramiden, entdecke uralte Geheimnisse, gleite über den Nil und erlebe Wunder, die Reisende seit Jahrhunderten inspirieren."
+      }
+    }
+  },
+  "Categories": {
+    "subtitle": "Handverlesene Abenteuer",
+    "title": "Tour-Kategorien",
+    "eyebrow": "KURATIERTE KOLLEKTIONEN AM ROTEN MEER",
+    "sectionTitle": "Außergewöhnliche Erlebnisse entdecken",
+    "sectionDescription": "Von abgeschiedenen smaragdgrünen Lagunen und privaten Motoryachten bis zu goldenen Sahara-Sonnenuntergängen – wählen Sie eine Kategorie für Ihre Reise nach Hurghada.",
+    "loading": "Tour-Kategorien werden geladen...",
+    "error": "Die Tour-Kategorien konnten nicht geladen werden.",
+    "retry": "Erneut versuchen",
+    "empty": "Zurzeit sind keine Tour-Kategorien verfügbar.",
+    "discover": "ENTDECKEN →",
+    "goTo": "Zu {destination} gehen",
+    "exploreTrips": "Reisen erkunden"
+  },
+  "Tours": {
+    "subtitle": "Touren entdecken",
+    "title": "Meistverkaufte Touren",
+    "homeEyebrow": "Bestseller-Touren",
+    "homeTitle": "Unsere beliebtesten Erlebnisse",
+    "homeDescription": "Entdecken Sie sorgfältig ausgewählte Erlebnisse am Roten Meer, in der Wüste und in Ägyptens historischen Städten.",
+    "allExperiences": "Alle Erlebnisse",
+    "viewDetails": "Details ansehen",
+    "from": "Ab",
+    "perPerson": "pro Person",
+    "contactForPrice": "Preis auf Anfrage",
+    "viewMore": "Mehr anzeigen",
+    "loadingFilters": "Filter werden geladen...",
+    "loadingTours": "Touren werden geladen...",
+    "noTours": "Momentan sind keine Touren verfügbar.",
+    "bookNow": "Jetzt buchen",
+    "addToCart": "In den Warenkorb"
+  },
+  "PopularDestinations": {
+    "subtitle": "Entdecke Ägyptens verborgene Schätze",
+    "title": "Beliebte Reiseziele",
+    "viewMore": "Mehr anzeigen",
+    "loading": "Beliebte Reiseziele werden geladen...",
+    "exploreTrips": "Reisen erkunden"
+  },
+  "HowItWorks": {
+    "subtitle": "Buche dein Abenteuer in Minuten",
+    "eyebrow": "Müheloser Buchungsprozess",
+    "title": "So funktioniert's",
+    "description": "Von Ihrer ersten Anfrage bis zur Rückkehr an Land wird jedes Detail sorgfältig für ein entspanntes Erlebnis am Roten Meer arrangiert.",
+    "steps": {
+      "step1": {
+        "title": "1. Wählen Sie Ihr Erlebnis",
+        "description": "Entdecken Sie unsere ausgewählten privaten Yachtcharter, Inselausflüge und Wüstenabenteuer oder bitten Sie um eine maßgeschneiderte Reiseroute für Ihre Gruppe."
+      },
+      "step2": {
+        "title": "2. Individuelle Planung mit unserem Concierge",
+        "description": "Stimmen Sie Ihre Wunschtermine, Essenswünsche und Hotelabholung direkt mit unserem lokalen Hospitality-Team in Hurghada ab."
+      },
+      "step3": {
+        "title": "3. In See stechen und entspannen",
+        "description": "Genießen Sie bequeme, klimatisierte Transfers zum Yachthafen, gehen Sie an Bord bei unserer aufmerksamen Crew und erleben Sie das Rote Meer in Ihrem eigenen Tempo."
+      },
+      "step4": {
+        "title": "Genieße die Reise",
+        "description": "Pack deine Koffer – wir kümmern uns um den Rest."
+      }
+    }
+  },
+  "Gallery": {
+    "subtitle": "Momente, die es wert sind, erinnert zu werden",
+    "title": "Unsere Galerie",
+    "loading": "Galerie wird geladen..."
+  },
+  "Blogs": {
+    "subtitle": "Entdecke Reiseführer",
+    "title": "Unsere Blogs",
+    "viewMore": "Weitere Artikel",
+    "readMore": "Mehr lesen",
+    "error": "Blogs konnten nicht geladen werden. Bitte versuche es später erneut.",
+    "empty": "Es scheint, als wäre dieser Bereich vorerst leer."
+  },
+  "Explore": {
+    "title": "Wo dein Abenteuer beginnt",
+    "description": "Wähle aus Ägyptens aufregendsten Reiseerlebnissen.",
+    "cta": "Touren jetzt entdecken"
+  },
+  "FAQ": {
+    "subtitle": "Deine perfekte Reise, mit Sorgfalt gestaltet",
+    "title": "Häufig gestellte Fragen",
+    "viewAll": "Alle FAQs ansehen →",
+    "showAll": "Alle FAQs anzeigen",
+    "hero": {
+      "subtitle": "Wir sind hier, um zu helfen",
+      "title": "Häufig gestellte Fragen"
+    },
+    "breadcrumb": {
+      "home": "Startseite",
+      "faq": "FAQ"
+    },
+    "allQuestions": "Alle Fragen",
+    "error": "Fragen konnten nicht geladen werden. Bitte versuche es später erneut."
+  },
+  "Footer": {
+    "companyDescription": "Jede Reise ist eine Gelegenheit zu erkunden, zu entspannen und unvergessliche Erinnerungen zu schaffen – mit Sorgfalt, Komfort und lokaler Expertise. Create Memories together.",
+    "quickAction": "Schnellzugriff",
+    "contactUs": "Kontaktiere uns",
+    "followUs": "Folge uns",
+    "poweredBy": "Unterstützt von",
+    "allRightsReserved": "Alle Rechte vorbehalten"
+  },
+  "DestinationsPage": {
+    "hero": {
+      "subtitle": "Entdecke Ägypten",
+      "title": "Entdecke Reiseziele, die jede Reise inspirieren",
+      "imageAlt": "Hurghada Reiseziel Wortkunst"
+    },
+    "breadcrumb": {
+      "home": "Startseite",
+      "destinations": "Reiseziele"
+    },
+    "card": {
+      "trips": "{count} Reisen",
+      "tripsSingular": "{count} Reise",
+      "destinationAlt": "Reiseziel {name}"
+    }
+  },
+  "TripsPage": {
+    "hero": {
+      "subtitle": "Entdecke Ägypten",
+      "title": "Finde dein nächstes Abenteuer"
+    },
+    "breadcrumb": {
+      "home": "Startseite",
+      "explore": "Erkunden"
+    },
+    "toolbar": {
+      "tripsFound": "{count} Reisen gefunden",
+      "tripFound": "{count} Reise gefunden",
+      "filter": "Filter",
+      "searchPlaceholder": "Suchen"
+    },
+    "sidebar": {
+      "filterTitle": "Filter",
+      "clearAll": "Alle Filter löschen",
+      "destination": "Reiseziel",
+      "anyDestination": "Beliebiges Reiseziel",
+      "priceRange": "Preisspanne",
+      "min": "Min",
+      "max": "Max",
+      "to": "Bis",
+      "tripsTypes": "Reisearten",
+      "allTrips": "Alle Reisen"
+    },
+    "grid": {
+      "error": "Reisen konnten nicht geladen werden. Bitte versuche es später erneut.",
+      "noTripsTitle": "Keine Reisen gefunden",
+      "noTripsDescription": "Versuche deine Filter anzupassen, um mehr Ergebnisse zu sehen."
+    },
+    "mobileFilters": {
+      "title": "Filter",
+      "applyButton": "Filter anwenden"
+    },
+    "showMore": {
+      "loading": "Lädt...",
+      "button": "Mehr anzeigen"
+    }
+  },
+  "GalleryPage": {
+    "hero": {
+      "subtitle": "Reisemomente",
+      "title": "Entdecke Ägypten durch unsere Linse",
+      "imageAlt": "Kamera mit Reisefotos"
+    },
+    "breadcrumb": {
+      "home": "Startseite",
+      "gallery": "Galerie"
+    },
+    "states": {
+      "loading": "Galerie wird geladen...",
+      "error": "Galeriebilder konnten nicht geladen werden.",
+      "empty": "Noch keine Bilder verfügbar."
+    },
+    "seeMore": "Mehr anzeigen"
+  },
+  "BlogsPage": {
+    "hero": {
+      "subtitle": "Entdecke Artikel",
+      "title": "Entdecke Geschichten, Reiseführer & Reisetipps",
+      "imageAlt": "Entdecke Geschichten, Reiseführer & Reisetipps"
+    },
+    "breadcrumb": {
+      "home": "Startseite",
+      "blogs": "Blog"
+    },
+    "search": {
+      "placeholder": "Suchen"
+    },
+    "tags": {
+      "label": "Beliebte Tags:",
+      "all": "Alle",
+      "sea": "Meer",
+      "safari": "Safari",
+      "history": "Geschichte"
+    },
+    "grid": {
+      "error": "Blogs konnten nicht geladen werden. Bitte versuche es später erneut.",
+      "empty": "Keine Artikel gefunden, die deiner Suche entsprechen.",
+      "seeMore": "Mehr anzeigen"
+    }
+  },
+  "AboutPage": {
+    "hero": {
+      "subtitle": "Unsere Geschichte",
+      "title": "Entdecke Ägypten mit Menschen, die es am besten kennen",
+      "imageAlt": "Blick aus einem Flugzeugfenster über den Wolken"
+    },
+    "breadcrumb": {
+      "home": "Startseite",
+      "about": "Über uns"
+    },
+    "intro": {
+      "title": "Deine Reise beginnt mit uns",
+      "description": "Wir schaffen unvergessliche Reiseerlebnisse, die dich dem Herzen Ägyptens näherbringen. Von kristallklaren Abenteuern am Roten Meer und spannenden Wüstensafaris bis hin zu berühmten historischen Wahrzeichen und malerischen Nilkreuzfahrten wird jede Reise sorgfältig gestaltet, um dich zu inspirieren, zu begeistern und Erinnerungen fürs Leben zu schaffen."
+    },
+    "company": {
+      "title": "Über unser Unternehmen",
+      "imageAlt": "Ägypten-Reisecollage",
+      "description": {
+        "part1": "Wir glauben, dass Reisen mehr ist als nur Orte zu besuchen: Es geht um Geschichten, Momente und Erinnerungen, die ein Leben lang bleiben.",
+        "part2": "Unser Team besteht aus lokalen Experten und Reisebegeisterten, die jedes versteckte Highlight, den perfekten Zeitpunkt und jedes Detail kennen, das aus einer Reise ein echtes Erlebnis macht."
+      }
+    },
+    "mission": {
+      "title": "Unsere Mission",
+      "description": "Wir bieten authentische, sichere und inspirierende Reiseerlebnisse, damit jeder Besucher Ägypten mit Vertrauen, Komfort und unvergesslichen Erinnerungen entdecken kann."
+    },
+    "vision": {
+      "title": "Unsere Vision",
+      "description": "Wir möchten Ägyptens vertrauenswürdigste Reiseplattform werden, indem wir Reisende mit außergewöhnlichen Reisezielen, hervorragendem Service und bedeutungsvollen kulturellen Erlebnissen verbinden."
+    },
+    "offers": {
+      "title": "Was bieten wir an?",
+      "items": {
+        "seaTrips": {
+          "title": "Meeresausflüge",
+          "description": "Schnorcheln, Inseln, kristallklares Wasser und Erholung."
+        },
+        "desertSafari": {
+          "title": "Wüstensafari",
+          "description": "Abenteuer, Kultur und unvergessliche Wüstenblicke"
+        },
+        "historicalTours": {
+          "title": "Historische Touren",
+          "description": "Entdecke Ägyptens antike Wunder mit erfahrenen Guides"
+        }
+      }
+    }
+  },
+  "ContactPage": {
+    "hero": {
+      "subtitle": "Kontakt aufnehmen",
+      "title": "Lass uns dein nächstes Abenteuer planen",
+      "description": "Ob du deinen Traumurlaub planst, nach der perfekten Tour suchst oder einfach eine Frage hast: Unser Team ist für dich da. Schreib uns, und lass uns gemeinsam unvergessliche Erinnerungen schaffen.",
+      "imageAlt": "Kontakt aufnehmen"
+    },
+    "breadcrumb": {
+      "home": "Startseite",
+      "contact": "Kontakt"
+    },
+    "form": {
+      "title": "Hast du Fragen? Schreib uns gerne",
+      "description": "Hast du eine Frage oder brauchst du weitere Informationen zu unseren Angeboten? Fülle das Formular aus, und wir melden uns so schnell wie möglich bei dir.",
+      "fields": {
+        "name": {
+          "label": "Dein Name",
+          "placeholder": "Namen eingeben"
+        },
+        "whatsapp": {
+          "label": "WhatsApp-Nummer",
+          "placeholder": "Geben Sie Ihre WhatsApp-Nummer ein"
+        },
+        "message": {
+          "label": "Nachricht",
+          "placeholder": "Schreibe deine Nachricht"
+        }
+      },
+      "submit": "Nachricht senden"
+    },
+    "info": {
+      "location": {
+        "label": "Standort",
+        "value": "Hurghada, Rotes Meer, Ägypten"
+      },
+      "phone": {
+        "label": "Ruf uns an"
+      },
+      "email": {
+        "label": "E-Mail"
+      }
+    },
+    "map": {
+      "title": "Karte des Standorts Hurghada, Ägypten"
+    },
+    "social": {
+      "title": "Folge uns",
+      "links": {
+        "facebook": "Facebook",
+        "instagram": "Instagram",
+        "tiktok": "TikTok",
+        "x": "X"
+      }
+    }
+  },
+  "CartPage": {
+    "header": {
+      "title": "Buchungswarenkorb",
+      "description": "Überprüfe deine ausgewählten Touren vor der Zahlung"
+    },
+    "loading": {
+      "label": "Warenkorb wird geladen"
+    },
+    "item": {
+      "remove": "Entfernen",
+      "removeAria": "{name} aus dem Warenkorb entfernen",
+      "travelers": "{count, plural, one {# Reisender} other {# Reisende}}",
+      "perPerson": "pro Person"
+    },
+    "summary": {
+      "title": "Buchungsübersicht",
+      "empty": "Dein Warenkorb ist leer.",
+      "package": "Paket",
+      "adult": "Erwachsener",
+      "child": "Kind",
+      "total": "Gesamt",
+      "removeAria": "{name} aus der Buchungsübersicht entfernen",
+      "checkout": "Weiter zur Kasse →"
+    },
+    "empty": {
+      "title": "Ihr Warenkorb ist derzeit leer",
+      "description": "Sieht so aus, als hätten Sie noch keine Reisen hinzugefügt. Entdecken Sie unsere neuesten Angebote und beginnen Sie mit der Planung Ihres nächsten Abenteuers!",
+      "button": "Reisen entdecken"
+    }
+  },
+  "CheckoutPage": {
+    "empty": {
+      "title": "Dein Warenkorb ist leer",
+      "description": "Bitte gehe zurück und wähle eine Reise aus, die du buchen möchtest.",
+      "cta": "Reisen entdecken"
+    },
+    "form": {
+      "billing": {
+        "title": "Rechnungsdetails",
+        "fields": {
+          "firstName": {
+            "label": "Vorname *",
+            "placeholder": "Vorname"
+          },
+          "lastName": {
+            "label": "Nachname *",
+            "placeholder": "Nachname"
+          },
+          "nationality": {
+            "label": "Nationalität *",
+            "placeholder": "Nationalität auswählen (z. B. EG, US, GB)"
+          },
+          "email": {
+            "label": "E-Mail-Adresse *",
+            "placeholder": "E-Mail-Adresse"
+          },
+          "phone": {
+            "label": "Telefonnummer *",
+            "placeholder": "Telefonnummer"
+          },
+          "hotelName": {
+            "label": "Hotelname (Optional)",
+            "placeholder": "Hotelname"
+          },
+          "roomNo": {
+            "label": "Zimmernummer (Optional)",
+            "placeholder": "Zimmernummer"
+          }
+        }
+      },
+      "coupon": {
+        "title": "Gutschein",
+        "placeholder": "Gutscheinnummer eingeben",
+        "apply": "Anwenden",
+        "applying": "Wird angewendet...",
+        "success": "Gutschein angewendet! Du sparst {amount}",
+        "invalid": "Ungültiger Gutscheincode"
+      },
+      "payment": {
+        "title": "Zahlungsmethode",
+        "bookNowPayLater": "Jetzt buchen, später bezahlen"
+      },
+      "submit": {
+        "confirm": "Buchung bestätigen",
+        "confirming": "Wird bestätigt...",
+        "error": "Die Buchung konnte nicht bestätigt werden. Bitte versuche es erneut."
+      },
+      "nationalityFallback": "Nicht angegeben"
+    },
+    "summary": {
+      "empty": "Dein Warenkorb ist leer.",
+      "title": "Reisedetails",
+      "travelerCount": "Anzahl der Reisenden:",
+      "package": "Paket",
+      "travelers": "Reisende:",
+      "adult": "Erwachsener",
+      "child": "Kind",
+      "subtotal": "Zwischensumme:",
+      "discount": "Rabatt:",
+      "total": "Gesamt:"
+    }
+  },
+  "CheckoutSuccessPage": {
+    "detailsTitle": "Buchungsdetails (ID: #{id})",
+    "name": "Name",
+    "email": "E-Mail",
+    "phone": "Telefon",
+    "nationality": "Nationalität",
+    "hotelName": "Hotelname",
+    "roomNo": "Zimmernummer",
+    "trips": "Ausflüge",
+    "tripName": "Ausflugsname",
+    "date": "Datum",
+    "travellers": "Reisende",
+    "subtotal": "Zwischensumme",
+    "totalPrice": "Gesamtpreis",
+    "travelerCount": "{adults} Erwachsene, {children} Kinder",
+    "messageUs": "Schreiben Sie uns für alle Details",
+    "messageIntro": "Hallo, ich habe gerade eine Buchung vorgenommen!",
+    "messageLabelName": "Name",
+    "messageLabelEmail": "E-Mail",
+    "messageLabelPhone": "Telefon",
+    "messageLabelHotel": "Hotel",
+    "messageLabelRoom": "Zimmernummer",
+    "messageTrips": "Ausflüge",
+    "messageTrip": "Ausflug",
+    "messageDate": "Datum",
+    "messageTravellers": "Reisende",
+    "messagePriceQuestion": "und der Gesamtpreis beträgt {price} €. Stimmt das?",
+    "imageAlt": "Buchung erfolgreich",
+    "title": "Buchung erfolgreich erstellt!",
+    "description": "Vielen Dank, dass du dich für uns entschieden hast. Wir haben deine Buchungsdetails erhalten und melden uns in Kürze bei dir.",
+    "backHome": "Zurück zur Startseite"
+  },
+  "Admin": {
+  "nav": {
+    "dashboard": "Dashboard",
+    "destinations": "Reiseziele",
+    "faq": "FAQ",
+    "tripTypes": "Ausflugstypen",
+    "trips": "Ausflüge",
+    "promoCodes": "Gutscheincodes",
+    "bookings": "Buchungen",
+    "reviews": "Bewertungen",
+    "blogs": "Blogs",
+    "gallery": "Galerie",
+    "heroImage": "Hero-Bild",
+    "settings": "Einstellungen",
+    "admins": "Verwaltung / Benutzer"
+  },
+  "shell": {
+    "languageLabel": "Sprache der Verwaltung",
+    "checkingSession": "Sitzung wird geprüft",
+    "openMenu": "Admin-Menü öffnen",
+    "closeMenu": "Admin-Menü schließen",
+    "logout": "Abmelden",
+    "loggingOut": "Abmeldung…",
+    "panel": "Adminbereich"
+  },
+  "auth": {
+    "brand": {
+      "workspace": "Admin-Arbeitsbereich",
+      "title": "Reiseerlebnisse klar und übersichtlich verwalten.",
+      "description": "Sicherer Zugriff auf Ausflüge, Inhalte und tägliche Abläufe in einem übersichtlichen Dashboard.",
+      "location": "Hurghada · Rotes Meer · Ägypten",
+      "imageAlt": "Erlebnis auf einer Luxusyacht"
+    },
+    "login": {
+      "eyebrow": "Willkommen zurück",
+      "title": "Anmelden",
+      "subtitle": "Melden Sie sich mit Ihrem Admin-Konto an, um das Dashboard zu öffnen.",
+      "email": "E-Mail",
+      "password": "Passwort",
+      "emailPlaceholder": "admin@example.com",
+      "passwordPlaceholder": "Passwort eingeben",
+      "forgotPassword": "Passwort vergessen?",
+      "showPassword": "Passwort anzeigen",
+      "hidePassword": "Passwort ausblenden",
+      "required": "E-Mail und Passwort sind erforderlich.",
+      "unable": "Anmeldung nicht möglich.",
+      "submit": "Anmelden",
+      "submitting": "Anmeldung läuft…"
+    },
+    "forgot": {
+      "eyebrow": "Passworthilfe",
+      "title": "Zugang zurücksetzen",
+      "subtitle": "Geben Sie Ihre Admin-E-Mail-Adresse ein. Falls das Konto existiert, senden wir Ihnen einen Zurücksetzungscode.",
+      "email": "E-Mail",
+      "placeholder": "admin@example.com",
+      "required": "Die E-Mail-Adresse ist erforderlich.",
+      "unable": "Anweisungen zum Zurücksetzen konnten nicht gesendet werden.",
+      "submit": "Code senden",
+      "submitting": "Wird gesendet…",
+      "back": "Zurück zur Anmeldung"
+    },
+    "reset": {
+      "eyebrow": "Neues Passwort",
+      "title": "Zurücksetzen abschließen",
+      "subtitle": "Fügen Sie den Zurücksetzungscode ein und wählen Sie ein neues Passwort für das Admin-Konto.",
+      "token": "Zurücksetzungscode",
+      "tokenPlaceholder": "443202",
+      "password": "Neues Passwort",
+      "passwordPlaceholder": "Neues Passwort eingeben",
+      "showPassword": "Passwort anzeigen",
+      "hidePassword": "Passwort ausblenden",
+      "required": "Code und neues Passwort sind erforderlich.",
+      "unable": "Passwort konnte nicht zurückgesetzt werden.",
+      "submit": "Passwort zurücksetzen",
+      "submitting": "Wird zurückgesetzt…",
+      "back": "Zurück zur Anmeldung"
+    }
+  },
+  "dashboard": {
+    "eyebrow": "Admin-Dashboard",
+    "title": "Dashboard",
+    "description": "Behalten Sie Buchungen, Umsatz, Kunden und besonders gefragte Ausflüge im Blick.",
+    "daily": "Tag",
+    "monthly": "Monat",
+    "yearly": "Jahr",
+    "refresh": "Bericht aktualisieren",
+    "totalBookings": "Buchungen gesamt",
+    "totalRevenue": "Umsatz gesamt",
+    "newCustomers": "Neue Kunden",
+    "topTrips": "Top-Ausflüge",
+    "bookingLeaders": "Meistgebuchte Ausflüge",
+    "loading": "Bericht wird geladen",
+    "bookings": "Buchungen",
+    "noTopTrips": "Noch keine Top-Ausflüge",
+    "topTripsHelp": "Top-Ausflüge erscheinen, sobald Buchungen erfasst wurden.",
+    "currentReport": "Aktueller Bericht",
+    "reportSummary": "Berichtsübersicht",
+    "unable": "Bericht konnte nicht geladen werden.",
+    "untitledTrip": "Ausflug ohne Titel"
+  }
+},
+  "A11y": {
+  "breadcrumb": "Brotkrumennavigation",
+  "heroLabel": "Luxuriöse Ausflüge am Roten Meer ab Hurghada",
+  "heroImageAlt": "Eine Luxusyacht fährt über das klare Wasser des Roten Meeres",
+  "primaryNavigation": "Hauptnavigation",
+  "mobileNavigation": "Mobile Navigation",
+  "whatsapp": "Schreiben Sie uns auf WhatsApp",
+  "close": "Schließen",
+  "previousImage": "Vorheriges Bild",
+  "nextImage": "Nächstes Bild",
+  "zoomHint": "Zum Vergrößern klicken",
+  "galleryImageAlt": "Galeriebild {number}",
+  "previousMonth": "Vorheriger Monat",
+  "nextMonth": "Nächster Monat"
+},
+  "SEO": {
+    "siteName": "Hurghada Zabargad Tours",
+    "defaultTitle": "Hurghada Zabargad Tours | Erlebnisse am Roten Meer",
+    "defaultDescription": "Entdecken Sie Bootsausflüge am Roten Meer, Inselaufenthalte, Wüstenabenteuer und authentische Erlebnisse in Ägypten.",
+    "openGraphImageAlt": "Reiseerlebnisse am Roten Meer mit Hurghada Zabargad Tours",
+    "pages": {
+      "home": { "title": "Hurghada Zabargad Tours | Erlebnisse am Roten Meer", "description": "Entdecken Sie Bootsausflüge am Roten Meer, Inselaufenthalte, Wüstenabenteuer und authentische Erlebnisse in Ägypten." },
+      "about": { "title": "Über uns | Hurghada Zabargad Tours", "description": "Lernen Sie das Team vor Ort kennen und erfahren Sie, wie wir besondere Reisen am Roten Meer und durch Ägypten gestalten." },
+      "destinations": { "title": "Reiseziele in Ägypten | Hurghada Zabargad Tours", "description": "Entdecken Sie Hurghada, das Rote Meer, Luxor, Gizeh und weitere unvergessliche Reiseziele in Ägypten." },
+      "trips": { "title": "Ägypten Touren und Ausflüge | Hurghada Zabargad Tours", "description": "Entdecken Sie Kreuzfahrten am Roten Meer, Inselaufenthalte, Wüstensafaris und historische Ausflüge." },
+      "tripDetails": { "title": "Ägypten Tour | Hurghada Zabargad Tours", "description": "Erfahren Sie mehr über Ablauf, Leistungen, Verfügbarkeit und Buchung Ihrer Ägyptenreise." },
+      "blogs": { "title": "Ägypten Reiseführer | Hurghada Zabargad Tours", "description": "Lesen Sie Reiseführer, praktische Tipps und Geschichten zur Planung Ihrer Ägyptenreise." },
+      "blogDetails": { "title": "Reisebericht aus Ägypten | Hurghada Zabargad Tours", "description": "Entdecken Sie Reiseberichte, Reiseziel-Guides und praktische Tipps für Ihren Ägyptenurlaub." },
+      "gallery": { "title": "Ägypten Reisegalerie | Hurghada Zabargad Tours", "description": "Sehen Sie Fotos von Kreuzfahrten am Roten Meer, Inselaufenthalten und Reisen durch Ägypten." },
+      "contact": { "title": "Kontakt | Hurghada Zabargad Tours", "description": "Kontaktieren Sie unser Team in Hurghada für Ausflugstipps, Reiseplanung und Buchungen." },
+      "faq": { "title": "Häufige Fragen | Hurghada Zabargad Tours", "description": "Hier finden Sie Antworten zu Ausflügen, Buchungen, Zahlungen und Reisen in Ägypten." },
+      "cart": { "title": "Ihr Buchungswagen | Hurghada Zabargad Tours", "description": "Prüfen Sie die ausgewählten Ausflüge für Ihre Ägyptenreise." },
+      "checkout": { "title": "Buchung abschließen | Hurghada Zabargad Tours", "description": "Geben Sie die Angaben der Reisenden ein und bestätigen Sie Ihre Ägypten-Tour." },
+      "checkoutSuccess": { "title": "Buchungsbestätigung | Hurghada Zabargad Tours", "description": "Unser Team in Hurghada hat Ihre Buchungsdaten erhalten." }
+    }
+  },
+  "SiteExtras": {
+    "Hero": { "imageAlt": "Eine Luxusyacht fährt über das klare Wasser des Roten Meeres", "home": { "titlePrefix": "Entdecken Sie den Zauber des", "titleAccent": "Roten Meeres", "description": "Unvergessliche Abenteuer auf dem Meer, Inselaufenthalte und authentische Erlebnisse in Ägypten.", "exploreCta": "Unsere Ausflüge entdecken", "bookCta": "Erlebnis buchen" } },
+    "Footer": {
+      "homeLabel": "Hurghada Zabargad Tours Startseite",
+      "companyDescription": "Sorgfältig zusammengestellte Ausflüge auf dem Meer, Inselaufenthalte und Wüstenabenteuer – mit Ortskenntnis und echter Begeisterung für das Rote Meer.",
+      "concierge": "WhatsApp-Concierge", "exploreTitle": "Entdecken", "popularTitle": "Beliebte Ausflüge", "officeTitle": "Büro in Hurghada", "address": "Hurghada, Gouvernement Rotes Meer, Ägypten",
+      "exploreLinks": { "home": "Startseite", "tours": "Unsere Ausflüge", "seaTrips": "Bootsausflüge", "desertSafari": "Wüstensafari", "about": "Über uns" },
+      "excursionLinks": { "orangeBay": "Insel-Ausflug zur Orange Bay", "dolphinHouse": "Schnorcheln am Dolphin House", "privateCharter": "Private Fahrt auf dem Roten Meer", "desertSafari": "Wüstensafari-Erlebnis" },
+      "visitInstagram": "Besuchen Sie uns auf Instagram", "visitFacebook": "Besuchen Sie uns auf Facebook", "visitTripadvisor": "Besuchen Sie uns auf Tripadvisor",
+      "copyright": "© {year} Hurghada Zabargad Tours. Alle Rechte vorbehalten.", "tagline": "Für anspruchsvolle Reisende am ägyptischen Roten Meer"
+    },
+    "WhatsApp": { "label": "Schreiben Sie uns auf WhatsApp" },
+    "BlogDetail": {
+      "home": "Startseite",
+      "blogs": "Blogs", "breadcrumbLabel": "Brotkrümelnavigation", "blogDetails": "Artikeldetails", "tableOfContents": "Inhaltsverzeichnis", "introduction": "Einleitung", "recentPosts": "Neueste Beiträge", "failed": "Der Blogbeitrag konnte nicht geladen werden.", "backToBlogs": "Zurück zum Blog", "noImage": "Kein Bild", "readMore": "Weiterlesen" },
+    "TripDetail": {
+      "reviewsHeading": "Bewertungen",
+      "submittingReview": "Wird gesendet…",
+      "daily": "Täglich",
+      "perPerson": "/ Person",
+      "breadcrumbLabel": "Brotkrümelnavigation", "invalidUrl": "Ungültige Ausflugsadresse", "loadFailed": "Die Ausflugsdetails konnten nicht geladen werden.", "tryAgain": "Erneut versuchen", "reviews": "{count, plural, one {# Bewertung} other {# Bewertungen}}", "noReviews": "Noch keine Bewertungen. Schreiben Sie die erste Bewertung!",
+      "addReview": "Bewertung schreiben", "reviewNotice": "Ihre E-Mail-Adresse wird nicht veröffentlicht. Pflichtfelder sind markiert", "review": "Bewertung", "firstName": "Vorname", "lastName": "Nachname", "email": "E-Mail", "phone": "Telefon", "comment": "Kommentar", "reviewPlaceholder": "Schreiben Sie Ihre Bewertung …",
+      "ratingRequired": "Bitte wählen Sie vor dem Absenden eine Sternebewertung aus.", "phoneInvalid": "Das Telefonnummernformat ist ungültig. Bitte geben Sie eine gültige Nummer ein.", "reviewSuccess": "Vielen Dank! Ihre Bewertung wurde erfolgreich gesendet.", "reviewFailed": "Die Bewertung konnte nicht gesendet werden. Bitte überprüfen Sie Ihre Angaben.", "submitReview": "Bewertung absenden",
+      "highlights": "Höhepunkte der Tour", "inclusionsTitle": "Leistungen und Ausschlüsse", "included": "Inklusive", "excluded": "Nicht inklusive", "infoTitle": "Tourinformationen", "location": "Ort", "duration": "Dauer", "availability": "Verfügbarkeit", "tourType": "Tourart",
+      "bookingSummary": "Buchungsübersicht", "package": "Paket", "adult": "Erwachsene", "child": "Kind", "total": "Gesamt", "from": "Ab", "childrenAge": "Kinder von 3 bis 11 Jahren", "checkAvailability": "Verfügbarkeit prüfen", "selectDate": "Bitte wählen Sie ein Tourdatum aus", "quantity": "Anzahl", "maxQuantity": "Sie können für dieses Paket bis zu 50 Personen auswählen", "minQuantity": "(Mindestens: 1)", "adults": "Erwachsene", "children": "Kinder", "childAgeShort": "3–11 Jahre", "addToCart": "In den Warenkorb", "proceedToCheckout": "Weiter zur Kasse", "mainImageAlt": "Hauptbild der Tour", "galleryImageAlt": "Bild aus der Tourgalerie", "contactForPrice": "Preis auf Anfrage"
+    }
+  }
+}

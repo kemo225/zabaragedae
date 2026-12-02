@@ -1,0 +1,687 @@
+{
+  "NotFound": {
+    "title": "404",
+    "subtitle": "Page Not Found",
+    "description": "Oops! The page you are looking for doesn't exist, has been removed, or is temporarily unavailable.",
+    "backToHome": "Back to Home"
+  },
+  "Header": {
+    "logoHome": "Hurghada Zabargad Tours home",
+    "openCart": "Open cart",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
+  },
+  "LocaleSwitcher": {
+    "label": "Change language",
+    "english": "English",
+    "french": "French",
+    "german": "German",
+    "polish": "Polish"
+  },
+  "Navigation": {
+    "home": "Home",
+    "destinations": "Destinations",
+    "trips": "Trips",
+    "gallery": "Gallery",
+    "blogs": "Blogs",
+    "about": "About Us",
+    "contact": "Contact Us",
+    "faq": "FAQ",
+    "allDestinations": "All Destinations",
+    "breadcrumbLabel": "Breadcrumb"
+  },
+  "Hero": {
+    "ariaLabel": "Featured Egypt travel experiences",
+    "cta": "Explore Trips",
+    "controls": {
+      "previousSlide": "Previous slide",
+      "nextSlide": "Next slide"
+    },
+    "destinationCards": {
+      "view": "View {destination}"
+    },
+    "destinations": {
+      "redSea": "Red Sea",
+      "luxor": "Luxor",
+      "giza": "Giza"
+    },
+    "slides": {
+      "boat": {
+        "subtitle": "Explore",
+        "title": "Every Journey Has a Story. Start Yours in Egypt.",
+        "description": "From the golden dunes of the Sahara to the vibrant coral reefs of the Red Sea, discover unforgettable adventures crafted for every traveler."
+      },
+      "sunset": {
+        "subtitle": "Explore",
+        "title": "Where Every Sunset Tells an Ancient Tale",
+        "description": "Watch golden sunsets paint the Sahara and the Nile in hues of amber and rose, and let Egypt's timeless beauty leave an impression that lasts a lifetime."
+      },
+      "prim": {
+        "subtitle": "Explore",
+        "title": "Walk Through Thousands of Years of History",
+        "description": "Stand before the majestic Pyramids, uncover ancient mysteries, cruise along the Nile, and experience the timeless wonders that have inspired travelers for centuries."
+      }
+    }
+  },
+  "Categories": {
+    "subtitle": "Handpicked Adventures",
+    "title": "Tour Categories",
+    "eyebrow": "CURATED RED SEA COLLECTIONS",
+    "sectionTitle": "Explore Extraordinary Experiences",
+    "sectionDescription": "From secluded emerald lagoons and private motor yachts to golden Sahara sunsets, select a category to tailor your Hurghada journey.",
+    "loading": "Loading tour categories...",
+    "error": "We couldn't load the tour categories.",
+    "retry": "Try Again",
+    "empty": "No tour categories are available right now.",
+    "discover": "DISCOVER →",
+    "goTo": "Go to {destination}",
+    "exploreTrips": "Explore Trips"
+  },
+  "Tours": {
+    "subtitle": "Explore Tours",
+    "title": "Best-Selling Tours",
+    "homeEyebrow": "Best-Selling Tours",
+    "homeTitle": "Our Most Popular Experiences",
+    "homeDescription": "Discover thoughtfully curated sea escapes, desert adventures, and iconic Egyptian sights.",
+    "allExperiences": "All Experiences",
+    "viewDetails": "View Details",
+    "from": "From",
+    "perPerson": "per person",
+    "contactForPrice": "Contact us for price",
+    "viewMore": "View More",
+    "loadingFilters": "Loading filters...",
+    "loadingTours": "Loading tours...",
+    "noTours": "No tours available at the moment.",
+    "bookNow": "Book Now",
+    "addToCart": "Add to Cart"
+  },
+  "PopularDestinations": {
+    "subtitle": "Explore Egypt's Hidden Gems",
+    "title": "Popular destinations",
+    "viewMore": "View More",
+    "loading": "Loading popular destinations...",
+    "exploreTrips": "Explore Trips"
+  },
+  "HowItWorks": {
+    "subtitle": "Book Your Adventure in Minutes",
+    "eyebrow": "Seamless Booking Process",
+    "title": "How It Works",
+    "description": "From your first inquiry to your return to shore, every detail is thoughtfully arranged for an effortless Red Sea experience.",
+    "steps": {
+      "step1": {
+        "title": "1. Choose Your Experience",
+        "description": "Browse our curated private yacht charters, island escapes, and desert adventures, or request a bespoke itinerary tailored to your group."
+      },
+      "step2": {
+        "title": "2. Personalize with Our Concierge",
+        "description": "Confirm your preferred dates, dietary preferences, and hotel pickup details directly with our local Hurghada hospitality team."
+      },
+      "step3": {
+        "title": "3. Set Sail & Unwind",
+        "description": "Enjoy seamless air-conditioned transfers to the marina, step aboard with our attentive crew, and experience the Red Sea at your own pace."
+      },
+      "step4": {
+        "title": "Enjoy the Journey",
+        "description": "Pack your bags we'll take care of the rest."
+      }
+    }
+  },
+  "Gallery": {
+    "subtitle": "Moments Worth Remembering",
+    "title": "Our Gallery",
+    "loading": "Loading gallery..."
+  },
+  "Blogs": {
+    "subtitle": "Discover travel guides",
+    "title": "Our Blogs",
+    "viewMore": "More Articles",
+    "readMore": "Read More",
+    "error": "Failed to load blogs. Please try again later.",
+    "empty": "It seems like this section is empty for now."
+  },
+  "Explore": {
+    "title": "Where Your Adventure Begins",
+    "description": "Choose from Egypt's most exciting travel experiences.",
+    "cta": "Explore Tour Now"
+  },
+  "FAQ": {
+    "subtitle": "Your Perfect Journey, Crafted with Care",
+    "title": "Frequently Asked Questions",
+    "viewAll": "View All FAQs →",
+    "showAll": "Show all FAQs",
+    "hero": {
+      "subtitle": "We're here to help",
+      "title": "Frequently Asked Questions"
+    },
+    "breadcrumb": {
+      "home": "Home",
+      "faq": "FAQ"
+    },
+    "allQuestions": "All Questions",
+    "error": "Failed to load questions. Please try again later."
+  },
+  "Footer": {
+    "companyDescription": "Every journey is an opportunity to explore, relax, and create unforgettable memories crafted with care, comfort, and local expertise. Create Memories together.",
+    "quickAction": "Quick Action",
+    "contactUs": "Contact Us",
+    "followUs": "Follow Us",
+    "poweredBy": "Powered By",
+    "allRightsReserved": "All Rights Reserved"
+  },
+  "DestinationsPage": {
+    "hero": {
+      "subtitle": "Explore Egypt",
+      "title": "Discover Destinations That Inspire Every Journey",
+      "imageAlt": "Hurghada destination word art"
+    },
+    "breadcrumb": {
+      "home": "Home",
+      "destinations": "Destinations"
+    },
+    "card": {
+      "trips": "{count} Trips",
+      "tripsSingular": "{count} Trip",
+      "destinationAlt": "{name} destination"
+    }
+  },
+  "TripsPage": {
+    "hero": {
+      "subtitle": "Explore Egypt",
+      "title": "Find Your Next Adventure"
+    },
+    "breadcrumb": {
+      "home": "Home",
+      "explore": "Explore"
+    },
+    "toolbar": {
+      "tripsFound": "{count} Trips Found",
+      "tripFound": "{count} Trip Found",
+      "filter": "Filter",
+      "searchPlaceholder": "Search"
+    },
+    "sidebar": {
+      "filterTitle": "Filter",
+      "clearAll": "Clear all filter",
+      "destination": "Destination",
+      "anyDestination": "Any Destination",
+      "priceRange": "Price Range",
+      "min": "Min",
+      "max": "Max",
+      "to": "To",
+      "tripsTypes": "Trips Types",
+      "allTrips": "All Trips"
+    },
+    "grid": {
+      "error": "Failed to load trips. Please try again later.",
+      "noTripsTitle": "No trips found",
+      "noTripsDescription": "Try adjusting your filters to see more results."
+    },
+    "mobileFilters": {
+      "title": "Filters",
+      "applyButton": "Apply Filters"
+    },
+    "showMore": {
+      "loading": "Loading...",
+      "button": "Show More"
+    }
+  },
+  "GalleryPage": {
+    "hero": {
+      "subtitle": "Travel Moments",
+      "title": "Explore Egypt Through Our Lens",
+      "imageAlt": "Camera with travel photos"
+    },
+    "breadcrumb": {
+      "home": "Home",
+      "gallery": "Gallery"
+    },
+    "states": {
+      "loading": "Loading gallery...",
+      "error": "Failed to load gallery images.",
+      "empty": "No images available yet."
+    },
+    "seeMore": "See More"
+  },
+  "BlogsPage": {
+    "hero": {
+      "subtitle": "Explore Articles",
+      "title": "Discover Stories, Guides & Travel Tips",
+      "imageAlt": "Discover Stories, Guides & Travel Tips"
+    },
+    "breadcrumb": {
+      "home": "Home",
+      "blogs": "Blogs"
+    },
+    "search": {
+      "placeholder": "Search"
+    },
+    "tags": {
+      "label": "Popular tags:",
+      "all": "All",
+      "sea": "Sea",
+      "safari": "Safari",
+      "history": "History"
+    },
+    "grid": {
+      "error": "Failed to load blogs. Please try again later.",
+      "empty": "No articles found matching your search.",
+      "seeMore": "See More"
+    }
+  },
+  "AboutPage": {
+    "hero": {
+      "subtitle": "Our Story",
+      "title": "Discover Egypt with People Who Know It Best",
+      "imageAlt": "Airplane window view above the clouds"
+    },
+    "breadcrumb": {
+      "home": "Home",
+      "about": "About Us"
+    },
+    "intro": {
+      "title": "Your Journey Begins With Us",
+      "description": "We create unforgettable travel experiences that bring you closer to the heart of Egypt. From crystal-clear Red Sea adventures and thrilling desert safaris to iconic historical landmarks and scenic Nile cruises, every journey is carefully designed to inspire, excite, and leave you with memories that last a lifetime."
+    },
+    "company": {
+      "title": "About Our Company",
+      "imageAlt": "Egypt travel collage",
+      "description": {
+        "part1": "We believe that travel is more than just visiting places it's about stories, moments, and memories that last a lifetime.",
+        "part2": "Our team is made up of local experts and travel enthusiasts who know every hidden gem, every perfect timing, and every detail that turns a trip into an experience."
+      }
+    },
+    "mission": {
+      "title": "Our Mission",
+      "description": "To provide authentic, safe, and inspiring travel experiences that allow every visitor to explore Egypt with confidence, comfort, and unforgettable memories."
+    },
+    "vision": {
+      "title": "Our Vision",
+      "description": "To become Egypt's most trusted travel platform by connecting travelers with extraordinary destinations, exceptional service, and meaningful cultural experiences."
+    },
+    "offers": {
+      "title": "What We Offer?",
+      "items": {
+        "seaTrips": {
+          "title": "Sea Trips",
+          "description": "Snorkeling, islands, crystal-clear waters, and relaxation."
+        },
+        "desertSafari": {
+          "title": "Desert Safari",
+          "description": "Adventure, culture, and unforgettable desert views"
+        },
+        "historicalTours": {
+          "title": "Historical Tours",
+          "description": "Explore Egypt's ancient wonders with expert guides"
+        }
+      }
+    }
+  },
+  "ContactPage": {
+    "hero": {
+      "subtitle": "Get in Touch",
+      "title": "Let's Start Your Next Adventure",
+      "description": "Whether you're planning your dream vacation, looking for the perfect tour, or simply have a question, our team is here to help. Reach out to us, and let's create unforgettable memories together.",
+      "imageAlt": "Get in touch"
+    },
+    "breadcrumb": {
+      "home": "Home",
+      "contact": "Contact Us"
+    },
+    "form": {
+      "title": "Have questions? Feel free to write us",
+      "description": "Have a question or need more information about our products? Fill out the form below and we'll get back to you as soon as possible.",
+      "fields": {
+        "name": {
+          "label": "Your name",
+          "placeholder": "Enter Name"
+        },
+        "whatsapp": {
+          "label": "WhatsApp Number",
+          "placeholder": "Enter your WhatsApp Number"
+        },
+        "message": {
+          "label": "Message",
+          "placeholder": "Write your message"
+        }
+      },
+      "submit": "Send Message"
+    },
+    "info": {
+      "location": {
+        "label": "Location",
+        "value": "Hurghada, Red Sea, Egypt"
+      },
+      "phone": {
+        "label": "Call Us"
+      },
+      "email": {
+        "label": "Email"
+      }
+    },
+    "map": {
+      "title": "Hurghada, Egypt location map"
+    },
+    "social": {
+      "title": "Follow Us",
+      "links": {
+        "facebook": "Facebook",
+        "instagram": "Instagram",
+        "tiktok": "TikTok",
+        "x": "X"
+      }
+    }
+  },
+  "CartPage": {
+    "header": {
+      "title": "Booking Cart",
+      "description": "Review your selected tours before payment"
+    },
+    "loading": {
+      "label": "Loading cart"
+    },
+    "item": {
+      "remove": "Remove",
+      "removeAria": "Remove {name} from cart",
+      "travelers": "{count, plural, one {# Traveler} other {# Travelers}}",
+      "perPerson": "per person"
+    },
+    "summary": {
+      "title": "Booking summary",
+      "empty": "Your cart is empty.",
+      "package": "Package",
+      "adult": "Adult",
+      "child": "Child",
+      "total": "Total",
+      "removeAria": "Remove {name} from booking summary",
+      "checkout": "Proceed to check out →"
+    },
+    "empty": {
+      "title": "Your cart is currently empty",
+      "description": "Looks like you haven't added any trips yet. Discover our latest offers and start planning your next adventure!",
+      "button": "Explore Trips"
+    }
+  },
+  "CheckoutPage": {
+    "empty": {
+      "title": "Your cart is empty",
+      "description": "Please go back and select a trip to book.",
+      "cta": "Explore trips"
+    },
+    "form": {
+      "billing": {
+        "title": "Billing Details",
+        "fields": {
+          "firstName": {
+            "label": "First Name *",
+            "placeholder": "First Name"
+          },
+          "lastName": {
+            "label": "Last Name *",
+            "placeholder": "Last Name"
+          },
+          "nationality": {
+            "label": "Nationality *",
+            "placeholder": "Select Nationality (e.g. EG, US, GB)"
+          },
+          "email": {
+            "label": "Email address *",
+            "placeholder": "Email Address"
+          },
+          "phone": {
+            "label": "Phone Number *",
+            "placeholder": "Phone Number"
+          },
+          "hotelName": {
+            "label": "Hotel Name (Optional)",
+            "placeholder": "Hotel Name"
+          },
+          "roomNo": {
+            "label": "Room Number (Optional)",
+            "placeholder": "Room Number"
+          }
+        }
+      },
+      "coupon": {
+        "title": "Coupon",
+        "placeholder": "Enter coupon Number",
+        "apply": "Apply",
+        "applying": "Applying...",
+        "success": "Coupon applied! You saved {amount}",
+        "invalid": "Invalid coupon code"
+      },
+      "payment": {
+        "title": "Payment Method",
+        "bookNowPayLater": "Book Now Pay later"
+      },
+      "submit": {
+        "confirm": "Confirm Booking",
+        "confirming": "Confirming...",
+        "error": "Failed to confirm booking. Please try again."
+      },
+      "nationalityFallback": "Not specified"
+    },
+    "summary": {
+      "empty": "Your cart is empty.",
+      "title": "Tour Details",
+      "travelerCount": "No. of Travellers:",
+      "package": "Package",
+      "travelers": "Traveller(s):",
+      "adult": "Adult",
+      "child": "Child",
+      "subtotal": "Subtotal:",
+      "discount": "Discount:",
+      "total": "Total:"
+    }
+  },
+  "CheckoutSuccessPage": {
+    "detailsTitle": "Booking Details (ID: #{id})",
+    "name": "Name",
+    "email": "Email",
+    "phone": "Phone",
+    "nationality": "Nationality",
+    "hotelName": "Hotel Name",
+    "roomNo": "Room No.",
+    "trips": "Trips",
+    "tripName": "Trip Name",
+    "date": "Date",
+    "travellers": "Travellers",
+    "subtotal": "Subtotal",
+    "totalPrice": "Total Price",
+    "travelerCount": "{adults} adults, {children} children",
+    "messageUs": "Message us to know the full details",
+    "messageIntro": "Hello, I just made a booking!",
+    "messageLabelName": "Name",
+    "messageLabelEmail": "Email",
+    "messageLabelPhone": "Phone",
+    "messageLabelHotel": "Hotel",
+    "messageLabelRoom": "Room No.",
+    "messageTrips": "Trips",
+    "messageTrip": "Trip",
+    "messageDate": "Date",
+    "messageTravellers": "Travellers",
+    "messagePriceQuestion": "and my total price is €{price}. Is that right?",
+    "imageAlt": "Booking successful",
+    "title": "Booking Created Successfully!",
+    "description": "Thank you for choosing us. We have received your booking details and will get in touch shortly.",
+    "backHome": "Back to Home"
+  },
+  "Admin": {
+  "nav": {
+    "dashboard": "Dashboard",
+    "destinations": "Destinations",
+    "faq": "FAQ",
+    "tripTypes": "Trip Types",
+    "trips": "Trips",
+    "promoCodes": "Promo Codes",
+    "bookings": "Bookings",
+    "reviews": "Reviews",
+    "blogs": "Blogs",
+    "gallery": "Gallery",
+    "heroImage": "Hero image",
+    "settings": "Settings",
+    "admins": "Admin / Users"
+  },
+  "shell": {
+    "languageLabel": "Admin language",
+    "checkingSession": "Checking session",
+    "openMenu": "Open admin menu",
+    "closeMenu": "Close admin menu",
+    "logout": "Logout",
+    "loggingOut": "Logging out...",
+    "panel": "Admin panel"
+  },
+  "auth": {
+    "brand": {
+      "workspace": "Admin workspace",
+      "title": "Manage travel experiences with clarity.",
+      "description": "Secure access for keeping tours, content, and daily operations in one calm dashboard.",
+      "location": "Hurghada · Red Sea · Egypt",
+      "imageAlt": "Luxury yacht experience"
+    },
+    "login": {
+      "eyebrow": "Welcome back",
+      "title": "Sign in",
+      "subtitle": "Use your admin account to access the dashboard.",
+      "email": "Email",
+      "password": "Password",
+      "emailPlaceholder": "admin@example.com",
+      "passwordPlaceholder": "Enter your password",
+      "forgotPassword": "Forgot password?",
+      "showPassword": "Show password",
+      "hidePassword": "Hide password",
+      "required": "Email and password are required.",
+      "unable": "Unable to sign in.",
+      "submit": "Sign in",
+      "submitting": "Signing in..."
+    },
+    "forgot": {
+      "eyebrow": "Password help",
+      "title": "Reset access",
+      "subtitle": "Enter your admin email and we will send a reset token if the account exists.",
+      "email": "Email",
+      "placeholder": "admin@example.com",
+      "required": "Email is required.",
+      "unable": "Unable to send reset instructions.",
+      "submit": "Send reset token",
+      "submitting": "Sending...",
+      "back": "Back to sign in"
+    },
+    "reset": {
+      "eyebrow": "New password",
+      "title": "Finish reset",
+      "subtitle": "Paste the reset token and choose a new password for the admin account.",
+      "token": "Reset token",
+      "tokenPlaceholder": "443202",
+      "password": "New password",
+      "passwordPlaceholder": "Enter a new password",
+      "showPassword": "Show password",
+      "hidePassword": "Hide password",
+      "required": "Reset token and new password are required.",
+      "unable": "Unable to reset password.",
+      "submit": "Reset password",
+      "submitting": "Resetting...",
+      "back": "Back to sign in"
+    }
+  },
+  "dashboard": {
+    "eyebrow": "Admin dashboard",
+    "title": "Dashboard",
+    "description": "Track booking activity, revenue, customers, and the trips that are getting the most attention.",
+    "daily": "Daily",
+    "monthly": "Monthly",
+    "yearly": "Yearly",
+    "refresh": "Refresh report",
+    "totalBookings": "Total bookings",
+    "totalRevenue": "Total revenue",
+    "newCustomers": "New customers",
+    "topTrips": "Top trips",
+    "bookingLeaders": "Booking leaders",
+    "loading": "Loading report",
+    "bookings": "bookings",
+    "noTopTrips": "No top trips yet",
+    "topTripsHelp": "Top trips will appear after bookings are recorded.",
+    "currentReport": "Current report",
+    "reportSummary": "Report summary",
+    "unable": "Unable to load report.",
+    "untitledTrip": "Untitled trip"
+  }
+},
+  "A11y": {
+  "breadcrumb": "Breadcrumb",
+  "heroLabel": "Luxury Red Sea excursions from Hurghada",
+  "heroImageAlt": "Luxury yacht cruising over the clear waters of the Red Sea",
+  "primaryNavigation": "Primary navigation",
+  "mobileNavigation": "Mobile navigation",
+  "whatsapp": "Chat with us on WhatsApp",
+  "close": "Close",
+  "previousImage": "Previous image",
+  "nextImage": "Next image",
+  "zoomHint": "Click to zoom in",
+  "galleryImageAlt": "Gallery image {number}",
+  "previousMonth": "Previous month",
+  "nextMonth": "Next month"
+},
+  "SEO": {
+    "siteName": "Hurghada Zabargad Tours",
+    "defaultTitle": "Hurghada Zabargad Tours | Red Sea Experiences",
+    "defaultDescription": "Discover Red Sea boat trips, island escapes, desert adventures, and authentic Egyptian experiences.",
+    "openGraphImageAlt": "Red Sea travel experiences with Hurghada Zabargad Tours",
+    "pages": {
+      "home": { "title": "Hurghada Zabargad Tours | Red Sea Experiences", "description": "Discover Red Sea boat trips, island escapes, desert adventures, and authentic Egyptian experiences." },
+      "about": { "title": "About Us | Hurghada Zabargad Tours", "description": "Meet the local team behind Hurghada Zabargad Tours and learn how we create thoughtful Red Sea and Egypt travel experiences." },
+      "destinations": { "title": "Egypt Destinations | Hurghada Zabargad Tours", "description": "Explore Hurghada, the Red Sea, Luxor, Giza, and other memorable destinations across Egypt." },
+      "trips": { "title": "Egypt Tours and Trips | Hurghada Zabargad Tours", "description": "Browse Red Sea cruises, island escapes, desert safaris, and historic tours across Egypt." },
+      "tripDetails": { "title": "Egypt Tour | Hurghada Zabargad Tours", "description": "Explore trip details, inclusions, availability, and booking information for your Egypt adventure." },
+      "blogs": { "title": "Egypt Travel Guides | Hurghada Zabargad Tours", "description": "Read travel guides, practical tips, and stories to help plan your visit to Egypt." },
+      "blogDetails": { "title": "Egypt Travel Story | Hurghada Zabargad Tours", "description": "Read travel stories, destination guides, and practical advice for your Egypt trip." },
+      "gallery": { "title": "Egypt Travel Gallery | Hurghada Zabargad Tours", "description": "Browse photos from Red Sea cruises, island escapes, and journeys across Egypt." },
+      "contact": { "title": "Contact Us | Hurghada Zabargad Tours", "description": "Contact our Hurghada team for help choosing a tour, planning your trip, or making a booking." },
+      "faq": { "title": "Frequently Asked Questions | Hurghada Zabargad Tours", "description": "Find answers about tours, bookings, payments, and travel in Egypt." },
+      "cart": { "title": "Your Booking Cart | Hurghada Zabargad Tours", "description": "Review the trips selected for your Egypt adventure." },
+      "checkout": { "title": "Complete Your Booking | Hurghada Zabargad Tours", "description": "Enter your traveler details and confirm your Egypt tour booking." },
+      "checkoutSuccess": { "title": "Booking Confirmation | Hurghada Zabargad Tours", "description": "Your booking details have been received by our Hurghada team." }
+    }
+  },
+  "SiteExtras": {
+    "Hero": {
+      "imageAlt": "Luxury yacht cruising over the clear waters of the Red Sea",
+      "home": { "titlePrefix": "Discover the Magic of the", "titleAccent": "Red Sea", "description": "Unforgettable sea adventures, island escapes, and authentic Egyptian experiences.", "exploreCta": "Explore our tours", "bookCta": "Book your experience" }
+    },
+    "Footer": {
+      "homeLabel": "Hurghada Zabargad Tours home",
+      "companyDescription": "Thoughtfully curated sea journeys, island escapes, and desert experiences, guided by local knowledge and a genuine love for the Red Sea.",
+      "concierge": "WhatsApp Concierge",
+      "exploreTitle": "Explore",
+      "popularTitle": "Popular Excursions",
+      "officeTitle": "Hurghada Office",
+      "address": "Hurghada, Red Sea Governorate, Egypt",
+      "exploreLinks": { "home": "Home", "tours": "Our Tours", "seaTrips": "Sea Trips", "desertSafari": "Desert Safari", "about": "About Us" },
+      "excursionLinks": { "orangeBay": "Orange Bay Island Escape", "dolphinHouse": "Dolphin House Snorkeling", "privateCharter": "Private Red Sea Charter", "desertSafari": "Desert Safari Experience" },
+      "visitInstagram": "Visit us on Instagram",
+      "visitFacebook": "Visit us on Facebook",
+      "visitTripadvisor": "Visit us on Tripadvisor",
+      "copyright": "© {year} Hurghada Zabargad Tours. All rights reserved.",
+      "tagline": "Crafted for discerning travelers on the Egyptian Red Sea"
+    },
+    "WhatsApp": { "label": "Chat with us on WhatsApp" },
+    "BlogDetail": {
+      "home": "Home",
+      "blogs": "Blogs",
+      "breadcrumbLabel": "Breadcrumb", "blogDetails": "Blog details", "tableOfContents": "Table of Contents", "introduction": "Introduction", "recentPosts": "Recent Posts", "failed": "Failed to load blog post.", "backToBlogs": "Back to Blogs", "noImage": "No image", "readMore": "Read More"
+    },
+    "TripDetail": {
+      "reviewsHeading": "Reviews",
+      "submittingReview": "Submitting...",
+      "daily": "Daily",
+      "perPerson": "/ person",
+      "breadcrumbLabel": "Breadcrumb", "invalidUrl": "Invalid trip URL", "loadFailed": "Failed to load trip details", "tryAgain": "Try Again",
+      "reviews": "{count, plural, one {# review} other {# reviews}}", "noReviews": "No reviews yet. Be the first to review!", "addReview": "Add Review",
+      "reviewNotice": "Your email address will not be published. Required fields are marked", "review": "Review", "firstName": "First Name", "lastName": "Last Name", "email": "Email", "phone": "Phone", "comment": "Comment", "reviewPlaceholder": "Write your review...",
+      "ratingRequired": "Please select a star rating before submitting.", "phoneInvalid": "The phone number format is incorrect. Please enter a valid number.", "reviewSuccess": "Thank you! Your review has been submitted successfully.", "reviewFailed": "Failed to submit review. Please check your information.", "submitReview": "Submit Review",
+      "highlights": "Tour Highlights", "inclusionsTitle": "Inclusions and Exclusions", "included": "Included", "excluded": "Excluded", "infoTitle": "Trip Info", "location": "Location", "duration": "Duration", "availability": "Availability", "tourType": "Tour Type",
+      "bookingSummary": "Booking summary", "package": "Package", "adult": "Adult", "child": "Child", "total": "Total", "from": "From", "childrenAge": "Children 3–11 years", "checkAvailability": "Check Availability",
+      "selectDate": "Please select a tour date", "quantity": "Quantity", "maxQuantity": "You can select up to 50 for this package", "minQuantity": "(Min: 1)", "adults": "Adults", "children": "Children", "childAgeShort": "3–11 years", "addToCart": "Add to Cart", "proceedToCheckout": "Proceed to checkout",
+      "mainImageAlt": "Main trip image", "galleryImageAlt": "Trip gallery image", "contactForPrice": "Contact us for price"
+    }
+  }
+}

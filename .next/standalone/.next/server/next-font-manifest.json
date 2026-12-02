@@ -1,0 +1,172 @@
+{
+  "app": {
+    "[project]/app/[locale]/(site)/About/page": [
+      "static/media/fba5a26ea33df6a3-s.p.18rizl4rsrl42.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/c994bed1cd88e22e-s.p.0xhei97j-077g.woff2"
+    ],
+    "[project]/app/[locale]/(site)/Destinations/page": [
+      "static/media/fba5a26ea33df6a3-s.p.18rizl4rsrl42.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/c994bed1cd88e22e-s.p.0xhei97j-077g.woff2"
+    ],
+    "[project]/app/[locale]/(site)/[...rest]/page": [
+      "static/media/fba5a26ea33df6a3-s.p.18rizl4rsrl42.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/c994bed1cd88e22e-s.p.0xhei97j-077g.woff2"
+    ],
+    "[project]/app/[locale]/(site)/blogs/[slug]/page": [
+      "static/media/fba5a26ea33df6a3-s.p.18rizl4rsrl42.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/c994bed1cd88e22e-s.p.0xhei97j-077g.woff2"
+    ],
+    "[project]/app/[locale]/(site)/blogs/page": [
+      "static/media/fba5a26ea33df6a3-s.p.18rizl4rsrl42.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/c994bed1cd88e22e-s.p.0xhei97j-077g.woff2"
+    ],
+    "[project]/app/[locale]/(site)/cart/page": [
+      "static/media/fba5a26ea33df6a3-s.p.18rizl4rsrl42.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/c994bed1cd88e22e-s.p.0xhei97j-077g.woff2"
+    ],
+    "[project]/app/[locale]/(site)/checkout/page": [
+      "static/media/fba5a26ea33df6a3-s.p.18rizl4rsrl42.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/c994bed1cd88e22e-s.p.0xhei97j-077g.woff2"
+    ],
+    "[project]/app/[locale]/(site)/checkout/success/page": [
+      "static/media/fba5a26ea33df6a3-s.p.18rizl4rsrl42.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/c994bed1cd88e22e-s.p.0xhei97j-077g.woff2"
+    ],
+    "[project]/app/[locale]/(site)/contact-us/page": [
+      "static/media/fba5a26ea33df6a3-s.p.18rizl4rsrl42.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/c994bed1cd88e22e-s.p.0xhei97j-077g.woff2"
+    ],
+    "[project]/app/[locale]/(site)/faq/page": [
+      "static/media/fba5a26ea33df6a3-s.p.18rizl4rsrl42.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/c994bed1cd88e22e-s.p.0xhei97j-077g.woff2"
+    ],
+    "[project]/app/[locale]/(site)/gallery/page": [
+      "static/media/fba5a26ea33df6a3-s.p.18rizl4rsrl42.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/c994bed1cd88e22e-s.p.0xhei97j-077g.woff2"
+    ],
+    "[project]/app/[locale]/(site)/page": [
+      "static/media/fba5a26ea33df6a3-s.p.18rizl4rsrl42.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/c994bed1cd88e22e-s.p.0xhei97j-077g.woff2"
+    ],
+    "[project]/app/[locale]/(site)/trips/[slug]/page": [
+      "static/media/fba5a26ea33df6a3-s.p.18rizl4rsrl42.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/c994bed1cd88e22e-s.p.0xhei97j-077g.woff2"
+    ],
+    "[project]/app/[locale]/(site)/trips/page": [
+      "static/media/fba5a26ea33df6a3-s.p.18rizl4rsrl42.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/c994bed1cd88e22e-s.p.0xhei97j-077g.woff2"
+    ],
+    "[project]/app/_not-found/page": [
+      "static/media/fba5a26ea33df6a3-s.p.18rizl4rsrl42.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/c994bed1cd88e22e-s.p.0xhei97j-077g.woff2"
+    ],
+    "[project]/app/admin/admins/page": [
+      "static/media/fba5a26ea33df6a3-s.p.18rizl4rsrl42.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/c994bed1cd88e22e-s.p.0xhei97j-077g.woff2"
+    ],
+    "[project]/app/admin/blogs/page": [
+      "static/media/fba5a26ea33df6a3-s.p.18rizl4rsrl42.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/c994bed1cd88e22e-s.p.0xhei97j-077g.woff2"
+    ],
+    "[project]/app/admin/bookings/page": [
+      "static/media/fba5a26ea33df6a3-s.p.18rizl4rsrl42.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/c994bed1cd88e22e-s.p.0xhei97j-077g.woff2"
+    ],
+    "[project]/app/admin/dashboard/page": [
+      "static/media/fba5a26ea33df6a3-s.p.18rizl4rsrl42.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/c994bed1cd88e22e-s.p.0xhei97j-077g.woff2"
+    ],
+    "[project]/app/admin/destinations/page": [
+      "static/media/fba5a26ea33df6a3-s.p.18rizl4rsrl42.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/c994bed1cd88e22e-s.p.0xhei97j-077g.woff2"
+    ],
+    "[project]/app/admin/faq/page": [
+      "static/media/fba5a26ea33df6a3-s.p.18rizl4rsrl42.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/c994bed1cd88e22e-s.p.0xhei97j-077g.woff2"
+    ],
+    "[project]/app/admin/forgot-password/page": [
+      "static/media/fba5a26ea33df6a3-s.p.18rizl4rsrl42.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/c994bed1cd88e22e-s.p.0xhei97j-077g.woff2"
+    ],
+    "[project]/app/admin/gallery/page": [
+      "static/media/fba5a26ea33df6a3-s.p.18rizl4rsrl42.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/c994bed1cd88e22e-s.p.0xhei97j-077g.woff2"
+    ],
+    "[project]/app/admin/hero-image/page": [
+      "static/media/fba5a26ea33df6a3-s.p.18rizl4rsrl42.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/c994bed1cd88e22e-s.p.0xhei97j-077g.woff2"
+    ],
+    "[project]/app/admin/login/page": [
+      "static/media/fba5a26ea33df6a3-s.p.18rizl4rsrl42.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/c994bed1cd88e22e-s.p.0xhei97j-077g.woff2"
+    ],
+    "[project]/app/admin/promo-codes/page": [
+      "static/media/fba5a26ea33df6a3-s.p.18rizl4rsrl42.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/c994bed1cd88e22e-s.p.0xhei97j-077g.woff2"
+    ],
+    "[project]/app/admin/reset-password/page": [
+      "static/media/fba5a26ea33df6a3-s.p.18rizl4rsrl42.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/c994bed1cd88e22e-s.p.0xhei97j-077g.woff2"
+    ],
+    "[project]/app/admin/reviews/page": [
+      "static/media/fba5a26ea33df6a3-s.p.18rizl4rsrl42.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/c994bed1cd88e22e-s.p.0xhei97j-077g.woff2"
+    ],
+    "[project]/app/admin/settings/page": [
+      "static/media/fba5a26ea33df6a3-s.p.18rizl4rsrl42.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/c994bed1cd88e22e-s.p.0xhei97j-077g.woff2"
+    ],
+    "[project]/app/admin/trip-types/page": [
+      "static/media/fba5a26ea33df6a3-s.p.18rizl4rsrl42.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/c994bed1cd88e22e-s.p.0xhei97j-077g.woff2"
+    ],
+    "[project]/app/admin/trips/page": [
+      "static/media/fba5a26ea33df6a3-s.p.18rizl4rsrl42.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/c994bed1cd88e22e-s.p.0xhei97j-077g.woff2"
+    ],
+    "[project]/app/admin/users/page": [
+      "static/media/fba5a26ea33df6a3-s.p.18rizl4rsrl42.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/c994bed1cd88e22e-s.p.0xhei97j-077g.woff2"
+    ],
+    "[project]/app/page": [
+      "static/media/fba5a26ea33df6a3-s.p.18rizl4rsrl42.woff2",
+      "static/media/2a65768255d6b625-s.p.3u4lli0-axodc.woff2",
+      "static/media/c994bed1cd88e22e-s.p.0xhei97j-077g.woff2"
+    ]
+  },
+  "appUsingSizeAdjust": true,
+  "pages": {},
+  "pagesUsingSizeAdjust": false
+}
