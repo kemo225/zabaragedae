@@ -167,7 +167,7 @@ export function PopularDestinationsSection({
   const defaultViewMoreHref = `/${locale}/Destinations`;
   const finalViewMoreHref = viewMoreHref ?? defaultViewMoreHref;
 
-  let displayDestinations = apiDestinations;
+  let displayDestinations: DestinationItem[] = apiDestinations;
   if (displayDestinations.length === 0 && destinations?.length) {
     displayDestinations = destinations.slice(0, 6);
   }
